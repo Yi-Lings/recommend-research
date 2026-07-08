@@ -1,4 +1,4 @@
-# 🎯 推荐研究助手 (Recommend Research)
+# 🎯 小红书推荐研究助手 (Recommend Research)
 
 ## 功能
 
