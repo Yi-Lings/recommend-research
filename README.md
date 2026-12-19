@@ -14,7 +14,7 @@
 ## 环境要求
 
 - Claude Code 环境
-- [opencli](https://github.com/yi-flow/opencli)（用于小红书数据采集）
+- [opencli](https://github.com/yi-flow/opencli)（仅小红书直采需要）
 - Node.js >= 18
 
 ## 安装说明
@@ -58,9 +58,15 @@ cp -r recommend-research /path/to/.claude/skills/recommend-research/
 
 ### 注意事项
 
-- 需要 `opencli` 已安装，且小红书登录状态有效
+- 小红书直采需要 `opencli` 和有效登录。无法直采时降级为 WebSearch，并注明来源限制
 - 搜索源返回 0 条结果时，输出开头会标注 `> 注：` 说明来源局限性
 - 所有推荐输出末尾附参考来源链接，便于自查
+
+## 相关工具
+
+[商品比价](https://github.com/Yi-Lings/purchase-research) · [官方资料与 PDF](https://github.com/Yi-Lings/query-report-skill) · [全部 Skills](https://github.com/Yi-Lings/Yi-Lings)
+
+本 Skill 可单独安装。维护者以 purchase-research 的 SKILL.md 为准，同步 research 标记间的来源规则；购物和综合推荐还同步 xhs 标记间的登录规则。仅在维护时复制对应区块，保留各自的触发词和输出模板。
 
 ## License
 
